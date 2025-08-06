@@ -1,4 +1,4 @@
-# Olá! Eu sou o Joel Lopes 👋
+# Seja bem vindo! Eu sou o Joel👋
 
 <p align="left">
   <a href="https://www.linkedin.com/in/joeljunr/" target="_blank">
@@ -11,11 +11,10 @@
 
 ## 👨‍💻 Sobre Mim
 
-Sou um profissional em **transição de carreira para a área de Segurança da Informação**, movido por uma curiosidade que começou na prática, consertando computadores, e hoje me leva a uma especialização focada em **Blue Team** e **Cyber Security**.
+Profissional em **transição de carreira para a área de Segurança da Informação**, com foco em **Blue Team** e **Resposta a Incidentes**.
 
-[cite_start]Minha jornada começou muito antes da faculdade, aprendendo sobre hardware e sistemas por conta própria[cite: 19]. [cite_start]Essa experiência me deu uma base sólida em resolução de problemas e uma visão prática que os manuais não ensinam[cite: 48]. [cite_start]Hoje, com a formação em **Análise e Desenvolvimento de Sistemas** concluída, estou aprofundando meus conhecimentos com um **Bacharelado em Sistemas de Informação** e uma **Pós-Graduação em Segurança da Informação**[cite: 20, 69, 71, 73].
+Minha jornada na tecnologia começou de forma autodidata, reparando computadores, o que me proporcionou uma base prática sólida em hardware, software e resolução de problemas complexos. Hoje, com a formação em **Análise e Desenvolvimento de Sistemas** concluída, estou aprofundando meus conhecimentos com um **Bacharelado em Sistemas de Informação** e uma **Pós-Graduação em Segurança da Informação**.
 
-[cite_start]Atualmente, no Grupo 3 Corações, aprendo diariamente sobre a importância de processos eficientes e seguros, atenção aos detalhes e resiliência[cite: 21, 22]. Acredito que a tecnologia só faz sentido quando é segura, e é para construir essa segurança que dedico meus estudos e minha carreira.
 
 ## 🛠️ Tecnologias e Ferramentas
 
@@ -27,11 +26,11 @@ Estou constantemente expandindo meu conjunto de habilidades. Estas são algumas 
   </a>
 </p>
 
-* [cite_start]**Segurança da Informação:** Análise de Logs e Alertas, Resposta a Incidentes, SIEM (Conceitos), Análise de Vulnerabilidades, Segurança de Endpoints, Mobile Device Management (MDM)[cite: 7].
-* [cite_start]**Redes:** Arquitetura de Redes, Análise de Tráfego, Firewalls (pfSense)[cite: 6].
-* [cite_start]**Cloud:** Defesa de Aplicações Web com AWS WAF[cite: 12].
+* **Segurança da Informação:** Análise de Logs e Alertas, Resposta a Incidentes, SIEM (Conceitos), Análise de Vulnerabilidades, Segurança de Endpoints, Mobile Device Management (MDM).
+* **Redes:** Arquitetura de Redes, Análise de Tráfego, Firewalls (pfSense).
+* **Cloud:** Defesa de Aplicações Web com AWS WAF.
 * **Sistemas Operacionais:** Windows e Linux.
-* [cite_start]**Automação:** Scripts em PowerShell[cite: 9].
+* **Automação:** Scripts em PowerShell.
 
 ## 🌱 Atualmente Aprendendo
 
@@ -49,4 +48,4 @@ Meu foco é o aprendizado contínuo. Atualmente, estou me dedicando a:
 
 ## 📫 Contato
 
-Vamos nos conectar! Você pode me encontrar no **[LinkedIn](https://www.linkedin.com/in/joeljunr/)** ou me enviar um e-mail em **[joeljunio5.com](mailto:joeljunio59@gmail.com)**.
+Vamos nos conectar! Você pode me encontrar no **[LinkedIn](https://www.linkedin.com/in/joeljunr/)** ou me enviar um e-mail em **[joeljunio59@gmail.com](mailto:joeljunio59@gmail.com)**.
