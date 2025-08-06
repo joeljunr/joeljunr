@@ -11,35 +11,34 @@
 
 ## 👨‍💻 Sobre Mim
 
-Profissional em transição de carreira para a área de **Segurança da Informação**, com foco em **Blue Team** e **Resposta a Incidentes**.
+Sou um profissional em **transição de carreira para a área de Segurança da Informação**, movido por uma curiosidade que começou na prática, consertando computadores, e hoje me leva a uma especialização focada em **Blue Team** e **Cyber Security**.
 
-[cite_start]Minha jornada na tecnologia começou de forma autodidata, reparando computadores, o que me proporcionou uma base prática sólida em hardware, software e resolução de problemas complexos[cite: 48, 49]. [cite_start]Hoje, com formação em **Análise e Desenvolvimento de Sistemas** [cite: 73] [cite_start]e cursando **Pós-Graduação em Segurança da Informação**[cite: 69], busco aplicar minha capacidade analítica e minha paixão investigativa para proteger ambientes digitais.
+[cite_start]Minha jornada começou muito antes da faculdade, aprendendo sobre hardware e sistemas por conta própria[cite: 19]. [cite_start]Essa experiência me deu uma base sólida em resolução de problemas e uma visão prática que os manuais não ensinam[cite: 48]. [cite_start]Hoje, com a formação em **Análise e Desenvolvimento de Sistemas** concluída, estou aprofundando meus conhecimentos com um **Bacharelado em Sistemas de Informação** e uma **Pós-Graduação em Segurança da Informação**[cite: 20, 69, 71, 73].
 
-[cite_start]Minha experiência em um ambiente operacional de alta performance me ensinou o valor dos processos, da atenção aos detalhes e da resiliência, características que considero essenciais para a área de cibersegurança[cite: 21, 22].
+[cite_start]Atualmente, no Grupo 3 Corações, aprendo diariamente sobre a importância de processos eficientes e seguros, atenção aos detalhes e resiliência[cite: 21, 22]. Acredito que a tecnologia só faz sentido quando é segura, e é para construir essa segurança que dedico meus estudos e minha carreira.
 
 ## 🛠️ Tecnologias e Ferramentas
 
-Aqui estão algumas das tecnologias com as quais tenho trabalhado e estudado:
+Estou constantemente expandindo meu conjunto de habilidades. Estas são algumas das tecnologias com as quais tenho trabalhado e estudado:
 
 <p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows8/windows8-original.svg" alt="Windows" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/powershell/powershell-plain.svg" alt="PowerShell" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/pfsense/pfsense/master/etc/logo/logo.svg" alt="pfSense" width="40" height="40"/>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=windows,linux,powershell,aws,pfsense,git" />
+  </a>
 </p>
 
-**Conceitos e Processos:**
-* **Segurança Ofensiva/Defensiva:** Blue Team, Análise de Vulnerabilidades, Resposta a Incidentes, SIEM, EDR, Análise de Logs.
-* **Segurança em Nuvem:** AWS WAF, Conceitos de Segurança em Cloud.
-* **Redes:** Arquitetura de Redes, Análise de Tráfego, Firewalls (pfSense).
+* [cite_start]**Segurança da Informação:** Análise de Logs e Alertas, Resposta a Incidentes, SIEM (Conceitos), Análise de Vulnerabilidades, Segurança de Endpoints, Mobile Device Management (MDM)[cite: 7].
+* [cite_start]**Redes:** Arquitetura de Redes, Análise de Tráfego, Firewalls (pfSense)[cite: 6].
+* [cite_start]**Cloud:** Defesa de Aplicações Web com AWS WAF[cite: 12].
+* **Sistemas Operacionais:** Windows e Linux.
+* [cite_start]**Automação:** Scripts em PowerShell[cite: 9].
 
 ## 🌱 Atualmente Aprendendo
 
-Estou sempre buscando expandir meu conhecimento. Meus focos atuais são:
-* **Cloud Security:** Aprofundando em arquiteturas seguras na nuvem (Azure e aprofundamento em AWS).
-* **Scripting para Automação:** Avançando em **PowerShell** e iniciando estudos em **Python** para automatizar rotinas de segurança.
-* **Análise de Malware:** Técnicas e ferramentas para engenharia reversa e análise de artefatos maliciosos.
+Meu foco é o aprendizado contínuo. Atualmente, estou me dedicando a:
+* **Aprofundar em Cloud Security:** Expandindo meus conhecimentos para o ecossistema do Microsoft Azure.
+* **Avançar em Automação:** Criando scripts mais complexos em PowerShell e iniciando estudos em Python para automatizar tarefas de segurança.
+* **Estudar Frameworks de Segurança:** Aprofundando em frameworks como o NIST Cybersecurity Framework para entender e aplicar as melhores práticas do mercado.
 
 ## 📊 Minhas Estatísticas no GitHub
 
@@ -50,4 +49,4 @@ Estou sempre buscando expandir meu conhecimento. Meus focos atuais são:
 
 ## 📫 Contato
 
-Você pode me encontrar no **[LinkedIn](https://www.linkedin.com/in/joeljunr/)** ou me enviar um e-mail em **[joeljunio59@gmail.com](mailto:joeljunio59@gmail.com)**. Vamos nos conectar!
+Vamos nos conectar! Você pode me encontrar no **[LinkedIn](https://www.linkedin.com/in/joeljunr/)** ou me enviar um e-mail em **[joeljunio5.com](mailto:joeljunio59@gmail.com)**.
